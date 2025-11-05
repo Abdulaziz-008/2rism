@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 98%;
+    height: 320px;
+    margin-top: 250px;
+}
+
+.footerTitle {
+    font-size: 46px;
+    margin-left: 40px;
+}
+
+.cards{
+    width: 85%;
+    height: 257px;
+    display: flex;
+    margin-top: 10px;
+    margin-left: 40px;
+}
+.leftCards{
+    display: flex;
+}
+.rightCards{
+    display: flex;
+}
+.card {
+    width: 245px;
+    height: 100px;
+    gap: 30px;
+}
+
+.card img{
+    width: 200px;
+    height: 180px;
+    border-radius: 24px;
+}
+
+ @media screen and (max-width: 1400px){
+    .cards{
+        flex-direction: column;
+    }
+    .card{
+        width: 50%;
+        height: 240px;
+        margin-bottom: 80px;
+    }
+    .card img{
+        width: 75%;
+    }
+
+ }
+
+ @media screen and (max-width:810px){
+    .cards{
+        font-size: 13px;
+    }
+
+    .card{
+        margin-bottom: 10px;
+    }
+    
+ }
+ @media screen and (max-width:650px){
+    .container{
+        margin-top: 80px;
+    }
+ }
+
+ @media screen and (max-width:573px) {
+    .cards{
+        width: 95%;
+        align-items: center;
+        margin-left: 10px;
+    }
+    .card{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .card img{
+        width: 90%;
+    }
+    .leftCards{
+        width: 250px;
+        height: 750px;
+        margin-bottom: 1px;
+        flex-direction: column;
+    }
+    .rightCards{
+        width: 250px;
+        height: 750px;
+        margin-top: 5px;
+        flex-direction: column;
+    }
+ }
+
